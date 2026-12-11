@@ -5,7 +5,7 @@
 Before sending a contract, HR offer, or client proposal to ChatGPT, Claude, or DeepSeek, drop it into Wenyin. Your Mac automatically identifies sensitive names, companies, contacts, IDs, and commercial details offline, replaces them with clean placeholders while keeping your formatting intact, and restores every real detail in one click after AI finishes editing.
 
 - **Website:** https://wenyin.site/en/
-- **Direct Download (Apple Silicon macOS 14+, Notarized DMG, ~28 MB):** https://github.com/JiangZhihao123/wenyin/releases/download/v0.0.3/Wenyin-0.0.3-arm64.dmg
+- **Direct Download (Apple Silicon macOS 14+, Notarized DMG, ~28 MB):** https://github.com/JiangZhihao123/wenyin/releases/download/v0.0.4/Wenyin-0.0.4-arm64.dmg
 
 ## Why Wenyin?
 
@@ -15,11 +15,11 @@ Before sending a contract, HR offer, or client proposal to ChatGPT, Claude, or D
 - **One-Click Restore** — Restore AI-edited `.docx` files back to the original details anytime, completely offline.
 - **Native Mac App** — Built for Apple Silicon (M1 / M2 / M3 / M4) Macs, signed with Developer ID and notarized by Apple.
 
-## Download & Verify (`v0.0.3`)
+## Download & Verify (`v0.0.4`)
 
-- **Installer:** `Wenyin-0.0.3-arm64.dmg` (~28 MB, Apple Silicon macOS 14+)
-- **Release Page:** https://github.com/JiangZhihao123/wenyin/releases/tag/v0.0.3
-- **SHA-256:** `d74c009dbc9521f07261c1484c0dff0024a20824f838db8be8e465139b4d8c5c`
+- **Installer:** `Wenyin-0.0.4-arm64.dmg` (~28 MB, Apple Silicon macOS 14+)
+- **Release Page:** https://github.com/JiangZhihao123/wenyin/releases/tag/v0.0.4
+- **SHA-256:** `caf84acc756722616d858c6c6e9fe888618f55e69fe7edfee28d511487e0bcd2`
 - **Free Trial:** 3-day full-feature trial, no account or registration required.
 
 > Always review redacted files before external sharing. Local redaction helps protect privacy but does not guarantee regulatory compliance.
