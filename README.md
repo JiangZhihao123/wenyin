@@ -57,7 +57,7 @@
 
 ## 版本、下载与免费体验
 
-- **当前版本**：`v1.0.6`（支持 macOS 13+ Apple Silicon M1–M4 与 Windows 10/11 64 位，暂不支持 Intel 芯片 Mac）
+- **当前版本**：`v1.0.7`（支持 macOS 13+ Apple Silicon M1–M4 与 Windows 10/11 64 位，暂不支持 Intel 芯片 Mac）
 - **下载入口**：
   - 国内推荐通过官网高速下载：[https://wenyintuomin.cn/download/](https://wenyintuomin.cn/download/)
   - 备用入口：[GitHub Releases](https://github.com/JiangZhihao123/wenyin/releases/latest)
